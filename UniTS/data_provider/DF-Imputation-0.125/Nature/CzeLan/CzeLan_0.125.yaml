@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_CzeLan_0.125:
+    task_name: imputation
+    dataset: CzeLan
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Nature/
+    data_path: CzeLan.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 11
+    dec_in: 11
+    c_out: 11

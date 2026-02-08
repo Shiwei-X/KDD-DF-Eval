@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_Wike2000_0.25:
+    task_name: imputation
+    dataset: Wike2000
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Web/
+    data_path: Wike2000.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 2000
+    dec_in: 2000
+    c_out: 2000

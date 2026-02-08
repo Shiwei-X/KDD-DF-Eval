@@ -1,0 +1,15 @@
+task_dataset:
+  LTF_BizITObs-Application_336:
+    task_name: long_term_forecast
+    dataset: BizITObs-Application
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Web/
+    data_path: BizITObs-Application.csv
+    features: M
+    seq_len: 512
+    label_len: 176
+    pred_len: 336
+    enc_in: 4
+    dec_in: 4
+    c_out: 4

@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_AQWan_0.25:
+    task_name: imputation
+    dataset: AQWan
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Environment/
+    data_path: AQWan.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 11
+    dec_in: 11
+    c_out: 11

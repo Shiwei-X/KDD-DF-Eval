@@ -1,0 +1,15 @@
+task_dataset:
+  LTF_Bitbrains-rnd100-cpuusage_336:
+    task_name: long_term_forecast
+    dataset: Bitbrains-rnd100-cpuusage
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Web/
+    data_path: Bitbrains-rnd100-cpuusage.csv
+    features: M
+    seq_len: 512
+    label_len: 176
+    pred_len: 336
+    enc_in: 7
+    dec_in: 7
+    c_out: 7

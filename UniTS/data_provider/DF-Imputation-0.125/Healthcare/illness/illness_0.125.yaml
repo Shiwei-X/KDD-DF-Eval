@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_illness_0.125:
+    task_name: imputation
+    dataset: illness
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Healthcare/
+    data_path: illness.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 7
+    dec_in: 7
+    c_out: 7

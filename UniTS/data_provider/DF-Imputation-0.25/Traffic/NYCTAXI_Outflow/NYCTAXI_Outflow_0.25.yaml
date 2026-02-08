@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_NYCTAXI_Outflow_0.25:
+    task_name: imputation
+    dataset: NYCTAXI_Outflow
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Traffic/
+    data_path: NYCTAXI_Outflow.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 263
+    dec_in: 263
+    c_out: 263

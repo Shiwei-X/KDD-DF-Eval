@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_Wind_0.125:
+    task_name: imputation
+    dataset: Wind
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Energy/
+    data_path: Wind.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 7
+    dec_in: 7
+    c_out: 7

@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_Bitbrains-rnd100-cpuusage_0.125:
+    task_name: imputation
+    dataset: Bitbrains-rnd100-cpuusage
+    data: custom
+    embed: timeF
+    root_path: ./dataset/CloudOps/
+    data_path: Bitbrains-rnd100-cpuusage.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 100
+    dec_in: 100
+    c_out: 100

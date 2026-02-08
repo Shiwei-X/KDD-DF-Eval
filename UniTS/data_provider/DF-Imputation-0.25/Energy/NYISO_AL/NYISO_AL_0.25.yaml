@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_NYISO_AL_0.25:
+    task_name: imputation
+    dataset: NYISO_AL
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Energy/
+    data_path: NYISO_AL.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 11
+    dec_in: 11
+    c_out: 11

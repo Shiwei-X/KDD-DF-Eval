@@ -1,0 +1,15 @@
+task_dataset:
+  LTF_Bitbrains-rnd100-memoryusage_48:
+    task_name: long_term_forecast
+    dataset: Bitbrains-rnd100-memoryusage
+    data: custom
+    embed: timeF
+    root_path: ./dataset/CloudOps/
+    data_path: Bitbrains-rnd100-memoryusage.csv
+    features: M
+    seq_len: 128
+    label_len: 80
+    pred_len: 48
+    enc_in: 100
+    dec_in: 100
+    c_out: 100

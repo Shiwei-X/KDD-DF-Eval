@@ -1,0 +1,15 @@
+task_dataset:
+  LTF_CAISO_AL_192:
+    task_name: long_term_forecast
+    dataset: CAISO_AL
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Energy/
+    data_path: CAISO_AL.csv
+    features: M
+    seq_len: 512
+    label_len: 320
+    pred_len: 192
+    enc_in: 34
+    dec_in: 34
+    c_out: 34

@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_CAISO_AL_0.25:
+    task_name: imputation
+    dataset: CAISO_AL
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Energy/
+    data_path: CAISO_AL.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 34
+    dec_in: 34
+    c_out: 34

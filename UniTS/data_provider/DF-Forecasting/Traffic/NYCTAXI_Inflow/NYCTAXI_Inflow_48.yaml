@@ -1,0 +1,15 @@
+task_dataset:
+  LTF_NYCTAXI_Inflow_48:
+    task_name: long_term_forecast
+    dataset: NYCTAXI_Inflow
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Traffic/
+    data_path: NYCTAXI_Inflow.csv
+    features: M
+    seq_len: 128
+    label_len: 80
+    pred_len: 48
+    enc_in: 263
+    dec_in: 263
+    c_out: 263

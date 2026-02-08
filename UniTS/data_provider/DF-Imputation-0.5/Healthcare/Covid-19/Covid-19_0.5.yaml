@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_Covid-19_0.5:
+    task_name: imputation
+    dataset: Covid-19
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Healthcare/
+    data_path: Covid-19.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 753
+    dec_in: 753
+    c_out: 753

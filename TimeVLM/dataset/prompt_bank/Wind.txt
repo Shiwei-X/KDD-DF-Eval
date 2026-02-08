@@ -1,0 +1,1 @@
+Wind records wind power data every 15 minutes from January 1, 2020, to May 21, 2020, which contains 7 indicators, such as pred_temperature, pred_wind_speed, pred_wind_direction, etc.

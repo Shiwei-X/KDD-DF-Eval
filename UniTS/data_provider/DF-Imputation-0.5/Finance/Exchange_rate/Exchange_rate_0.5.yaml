@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_Exchange_rate_0.5:
+    task_name: imputation
+    dataset: Exchange_rate
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Finance/
+    data_path: Exchange_rate.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 8
+    dec_in: 8
+    c_out: 8

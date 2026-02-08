@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_M_DENSE_0.375:
+    task_name: imputation
+    dataset: M_DENSE
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Traffic/
+    data_path: M_DENSE.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 30
+    dec_in: 30
+    c_out: 30

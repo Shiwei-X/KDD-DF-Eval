@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_BizITObs-Service_0.25:
+    task_name: imputation
+    dataset: BizITObs-Service
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Web/
+    data_path: BizITObs-Service.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 64
+    dec_in: 64
+    c_out: 64

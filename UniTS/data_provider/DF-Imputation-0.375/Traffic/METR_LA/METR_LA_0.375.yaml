@@ -1,0 +1,15 @@
+task_dataset:
+  IMP_METR_LA_0.375:
+    task_name: imputation
+    dataset: METR_LA
+    data: custom
+    embed: timeF
+    root_path: ./dataset/Traffic/
+    data_path: METR_LA.csv
+    features: M
+    seq_len: 192
+    label_len: 0
+    pred_len: 0
+    enc_in: 207
+    dec_in: 207
+    c_out: 207
